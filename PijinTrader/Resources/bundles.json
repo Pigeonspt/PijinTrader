@@ -22,6 +22,9 @@
     {"key": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_shortboard_blk.bundle"},
     {"key": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_base_blk.bundle"},
     {"key": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech.bundle"},
-    {"key": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech_fde.bundle"}
+    {"key": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech_fde.bundle"},
+    {"key": "Attachments/AR/ChargingHandles/charge_ar15_aero_breach_blk.bundle"},
+    {"key": "Attachments/AR/ChargingHandles/charge_ar15_aero_breach_fde.bundle"}
+    
   ]
 }
