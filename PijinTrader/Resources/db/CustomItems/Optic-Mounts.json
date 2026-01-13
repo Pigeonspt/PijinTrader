@@ -1,0 +1,1217 @@
+{
+  "68bda4e6251ecf44e66363f2": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_base_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5d2dc3e548f035404a1a4798",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount_000",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "68bda602cc37aa5443be6412",
+                  "68bdb1384ac0056332450aef",
+                  "68bdb0964b126c70a5dee9ab",
+                  "68bdaf678c31e83fd1c426ea",
+                  "68bf1b964f01f68dca668e99",
+                  "68bf1bb44ecc4540d7d5da02",
+                  "68bf1ba70d30f872c4a2a265"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount_001",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "68bda602cc37aa5443be6412",
+                  "68bdb1384ac0056332450aef",
+                  "68bdb0964b126c70a5dee9ab",
+                  "68bdaf678c31e83fd1c426ea",
+                  "68bf1b964f01f68dca668e99",
+                  "68bf1bb44ecc4540d7d5da02",
+                  "68bf1ba70d30f872c4a2a265"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Mount - FDE",
+        "shortName": "OMM PIC",
+        "description": "Irregular Defence OMM (Optic Mount Modular) Picatinny mounting platform"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60045": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bda602cc37aa5443be6412": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_shortboard_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Short - FDE",
+        "shortName": "OOM SB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60046": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bdaf678c31e83fd1c426ea": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_midboard_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Mid - FDE",
+        "shortName": "OOM MB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60047": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bdb0964b126c70a5dee9ab": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_longboard_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Long - FDE",
+        "shortName": "OOM LB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60048": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bdb1384ac0056332450aef": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_cap_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": 1,
+      "Conflictingitems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Cap - Black",
+        "shortName": "OOM CAP",
+        "description": "cap for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60049": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bf1b6b10622927a9eb62cf": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_base_blk.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5d2dc3e548f035404a1a4798",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount_000",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "68bda602cc37aa5443be6412",
+                  "68bdb1384ac0056332450aef",
+                  "68bdb0964b126c70a5dee9ab",
+                  "68bdaf678c31e83fd1c426ea",
+                  "68bf1b964f01f68dca668e99",
+                  "68bf1bb44ecc4540d7d5da02",
+                  "68bf1ba70d30f872c4a2a265"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount_001",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "68bda602cc37aa5443be6412",
+                  "68bdb1384ac0056332450aef",
+                  "68bdb0964b126c70a5dee9ab",
+                  "68bdaf678c31e83fd1c426ea",
+                  "68bf1b964f01f68dca668e99",
+                  "68bf1bb44ecc4540d7d5da02",
+                  "68bf1ba70d30f872c4a2a265"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Mount - Black",
+        "shortName": "OMM PIC",
+        "description": "Irregular Defence OMM (Optic Mount Modular) Picatinny mounting platform"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d6004a": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bf1b964f01f68dca668e99": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_shortboard_blk.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Short - Black",
+        "shortName": "OOM SB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d6004b": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bf1ba70d30f872c4a2a265": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_midboard_blk.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Mid - Black",
+        "shortName": "OOM MB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d6004c": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68bf1bb44ecc4540d7d5da02": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_longboard_blk.bundle",
+        
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5c06595c0db834001a66af6c",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5c5952732e2216398b5abda2",
+                  "644a3df63b0b6f03e101e065"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Irregular Defence OMM (Optic Mount Modular) Picatinny Board - Long - Black",
+        "shortName": "OOM LB",
+        "description": "Picatinny Board for the OMM Mount"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false, "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d6004d": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6966a10fb7fe19cfcf94c290": {
+    "itemTplToClone": "5c064c400db834001d23f468",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.125,
+      "Height": 2,
+      "Ergonomics": 1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5d2dc3e548f035404a1a4798",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "GBRS Eotech Lerna Eotech XPS Optic Riser",
+        "shortName": "Lerna",
+        "description": "Lerna is the first stand-alone optic mount designed for end-users that offers a 2.91” Optic Centerline for faster target ID, regardless of gear/equipment. A higher Optic allows for a more athletic posture and “Heads up” attitude that enables the end-users to maintain a vertical spine which translates to body armor or “presenting plates” to the threat. "
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {"containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_4X4", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X2", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X5", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_6X3", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 2000}
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6966a227afc5539b0094c291": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6966a24764135f186194c292": {
+    "itemTplToClone": "5c064c400db834001d23f468",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.125,
+      "Height": 2,
+      "Ergonomics": 1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5d2dc3e548f035404a1a4798",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "GBRS Eotech Lerna Eotech XPS Optic Riser (FDE)",
+        "shortName": "Lerna",
+        "description": "Lerna is the first stand-alone optic mount designed for end-users that offers a 2.91” Optic Centerline for faster target ID, regardless of gear/equipment. A higher Optic allows for a more athletic posture and “Heads up” attitude that enables the end-users to maintain a vertical spine which translates to body armor or “presenting plates” to the threat. "
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {"containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_4X4", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X2", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X5", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_6X3", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 2000}
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6966a262faffa0c11294c293": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+  
+  
+  
+  
+}

@@ -1,0 +1,448 @@
+{
+  "6963b99cdc19cbeb6f13d027": {
+    "itemTplToClone": "5c6d7b3d2e221600114c9b7d",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_irregular_defence_special_k_fde.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Irregular Defence Special K Pistol Grip (FDE)",
+        "shortName": "SPEC K",
+        "description": "Designed for use and compatibility with all AR pattern rifles.Proprietary diamond texture on all gripping surfaces gives positive control in the worst of conditions (maritime, rain, snow)"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6963c35a6868ce055c13d029": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6963c11d47bb377a8013d028": {
+    "itemTplToClone": "5c6d7b3d2e221600114c9b7d",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_irregular_defence_special_k_blk.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Irregular Defence Special K Pistol Grip",
+        "shortName": "SPEC K",
+        "description": "Designed for use and compatibility with all AR pattern rifles.Proprietary diamond texture on all gripping surfaces gives positive control in the worst of conditions (maritime, rain, snow)"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6963c35de6a2345c3013d02a": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6963fe0edfaf956762d7b0c1": {
+    "itemTplToClone": "5c6d7b3d2e221600114c9b7d",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_geissele_a17_blk.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Geissele A17 Pistol Grip",
+        "shortName": "A17",
+        "description": "The Geissele A17 Grip is a modern take on the classic 1911 grip angle for the AR15/M4 platform.  Incorporating a similar angle as the well-known 1911, the Geissele A17 Grip also features attractive anti-slip texturing and a thicker palm swell to assist with easily attaining a high tight hold."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6963ff82dc332e632fd7b0c5": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            { 
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6963fe77cca37d1f2dd7b0c3": {
+    "itemTplToClone": "5c6d7b3d2e221600114c9b7d",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_geissele_a17_fde.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Geissele A17 Pistol Grip (FDE)",
+        "shortName": "A17",
+        "description": "The Geissele A17 Grip is a modern take on the classic 1911 grip angle for the AR15/M4 platform.  Incorporating a similar angle as the well-known 1911, the Geissele A17 Grip also features attractive anti-slip texturing and a thicker palm swell to assist with easily attaining a high tight hold."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6963ff7e3d0aa59004d7b0c4": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "69663e774abdf8656f94c28d": {
+    "itemTplToClone": "6193dcd0f8ee7e52e4210a28",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_diefreeco_kungfu_fde.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": 0,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 DieFreeCo Kung FU pistol grip (FDE)",
+        "shortName": "Kung FU",
+        "description": "Designed for AR15/M4 and AR10/SR25 platforms, the Kung Fu Grip has a reduced angle providing a natural fighting posture when firing from modern standing and prone positions. It improves comfort when installed on firearms with a shorter length of pull, but feels right at home on standard LOP platforms as well. "
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {"containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_4X4", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X2", "probability": 200},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X5", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_6X3", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "69663f169e7679028094c28e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6966a51ac4c789e60a94c294": {
+    "itemTplToClone": "6193dcd0f8ee7e52e4210a28",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/PistolGrips/pistolgrip_ar15_diefreeco_kungfu_blk.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Ergonomics": 7,
+      "Recoil": 0,
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 DieFreeCo Kung FU pistol grip",
+        "shortName": "Kung FU",
+        "description": "Designed for AR15/M4 and AR10/SR25 platforms, the Kung Fu Grip has a reduced angle providing a natural fighting posture when firing from modern standing and prone positions. It improves comfort when installed on firearms with a shorter length of pull, but feels right at home on standard LOP platforms as well. "
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_pistol_grip"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {"containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_4X4", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X2", "probability": 200},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X5", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_6X3", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "69663f169e7679028094c28e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
