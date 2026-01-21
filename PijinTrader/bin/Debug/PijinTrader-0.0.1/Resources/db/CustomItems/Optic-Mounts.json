@@ -6,7 +6,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_base_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_fde.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -170,7 +170,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_shortboard_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_fde.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -273,7 +273,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_midboard_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_fde.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -376,7 +376,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_longboard_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_fde.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -479,7 +479,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_cap_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_cap_fde.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -555,7 +555,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_base_blk.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_blk.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -719,7 +719,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_shortboard_blk.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_blk.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -822,7 +822,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_midboard_blk.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_blk.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -925,7 +925,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/mount_all_irregular_defence_omm_longboard_blk.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_blk.bundle",
         
         "rcid": ""
       },
