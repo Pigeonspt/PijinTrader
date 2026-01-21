@@ -551,7 +551,7 @@
     },
     "locales": {
       "en": {
-        "name": "Ammunition Case 7.62x39mm",
+        "name": "Ammunition Case 7.62x39mm",  
         "shortName": "7.62x39mm",
         "description": "Thank you Eurker"
       }
