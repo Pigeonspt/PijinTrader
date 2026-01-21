@@ -319,7 +319,7 @@
       }
     }
   },
-  "696806cfe052b9978f955702": {
+  "69710df5b09fed72b54252c6": {
     "itemTplToClone": "6193dcd0f8ee7e52e4210a28",
     "parentId": "55818a684bdc2ddd698b456d",
     "handbookParentId": "5b5f761f86f774094242f1a1",
@@ -366,7 +366,7 @@
     "masteries": false,
     "traders": {
       "SKIER": {
-        "69663f169e7679028094c28e": {
+        "69710dfa4b328e34964252c7": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -382,7 +382,7 @@
       }
     }
   },
-  "696806b505da3dc21b955701": {
+  "69710dfeeb12b1a57a4252c8": {
     "itemTplToClone": "6193dcd0f8ee7e52e4210a28",
     "parentId": "55818a684bdc2ddd698b456d",
     "handbookParentId": "5b5f761f86f774094242f1a1",
@@ -429,7 +429,7 @@
     "masteries": false,
     "traders": {
       "SKIER": {
-        "69663f169e7679028094c28e": {
+        "69710e05306c9d80184252c9": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
