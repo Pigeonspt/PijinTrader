@@ -29,6 +29,8 @@
     {"key": "Storage/AmmunitionCases/item_container_308_case.bundle"},
     {"key": "Storage/AmmunitionCases/item_container_545_case.bundle"},
     {"key": "Storage/AmmunitionCases/item_container_556_case.bundle"},
-    {"key": "Storage/AmmunitionCases/item_container_762_case.bundle"}
+    {"key": "Storage/AmmunitionCases/item_container_762_case.bundle"},
+    {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_fde.bundle"},
+    {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_blk.bundle"}
   ]
 }

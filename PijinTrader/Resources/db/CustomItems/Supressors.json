@@ -1,0 +1,162 @@
+{
+  "6971153011510bee284252ca": {
+    "itemTplToClone": "5b7be47f5acfc400170e2dd2",
+    "parentId": "5448fe124bdc2da5018b4567",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_fde.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 2,
+      "Ergonomics": -1,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [ "6971153011510bee284252ca" ],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "Modtac M-RAC M-LOK Mounted Suppressor Shield (FDE)",
+        "shortName": "M-RAC",
+        "description": "The M-RAC Suppressor Shield sets a new standard in suppressor heat mitigation with its ultralight, recoil-proof design. Built for maximum durability, it’s an essential upgrade for any suppressor owner."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_mount_001"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "69711bcb550ef180fb4252ce": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "69711bc72b194a33e64252cd": {
+    "itemTplToClone": "5b7be47f5acfc400170e2dd2",
+    "parentId": "5448fe124bdc2da5018b4567",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_blk.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 2,
+      "Ergonomics": -1,
+      "Recoil": -2,
+      "Weight": 0.37,
+      "Conflictingitems": [ "6971153011510bee284252ca" ],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "Modtac M-RAC M-LOK Mounted Suppressor Shield",
+        "shortName": "M-RAC",
+        "description": "The M-RAC Suppressor Shield sets a new standard in suppressor heat mitigation with its ultralight, recoil-proof design. Built for maximum durability, it’s an essential upgrade for any suppressor owner."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_mount_001"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "69711bbde8e399cbe94252cc": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
