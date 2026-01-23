@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PijinTrader")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.0.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1+393a20c262bf5c71971e21d49e406fb624bd77a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1+59b5d24708f5a55c8dd7438cf8c1416c94dfff26")]
 [assembly: System.Reflection.AssemblyProductAttribute("PijinTrader")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PijinTrader")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.0.1.0")]

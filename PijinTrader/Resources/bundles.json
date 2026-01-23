@@ -32,6 +32,8 @@
     {"key": "Storage/AmmunitionCases/item_container_762_case.bundle"},
     {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_fde.bundle"},
     {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_blk.bundle"},
-    {"key": "Gear/Helmets/item_equipment_helmet_finnish_stahlhelm.bundle"}
+    {"key": "Attachments/AR/Suppressors/silcencer_helious_liberty_fde.bundle"},
+    {"key": "Gear/Helmets/item_equipment_helmet_finnish_stahlhelm.bundle"},
+    {"key": "Attachments/AR/Magazines/mag_stanag_magpul_pmag_gen_m3_556x45_20_xorp.bundle"}
   ]
 }
