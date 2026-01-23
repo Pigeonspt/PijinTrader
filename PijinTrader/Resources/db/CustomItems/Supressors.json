@@ -158,5 +158,63 @@
         }
       }
     }
+  },
+  "6973dd2d53d7736f028766b1": {
+    "itemTplToClone": "5a9fbb84a2750c00137fa685",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Suppressors/silcencer_helious_liberty_fde.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "Helios 5.56x45 sound suppressor With Liberty Kevlar \"StraightJacket\" Wrap",
+        "shortName": "StraightJacket",
+        "description": "Helios 5.56x45 sound suppressor With Liberty Kevlar \"StraightJacket\" Wrap"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {"containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_4X4", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X2", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_5X5", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WEAPON_BOX_6X3", "probability": 2000},
+      {"containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 2000}
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6973df6d265bc067678766b2": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
   }
 }
