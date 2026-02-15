@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "G:\\stuff\\Escape From Tarkov stuff\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj": {}
+    "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj": {}
   },
   "projects": {
-    "G:\\stuff\\Escape From Tarkov stuff\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj": {
+    "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj": {
       "version": "0.0.1",
       "restore": {
-        "projectUniqueName": "G:\\stuff\\Escape From Tarkov stuff\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
+        "projectUniqueName": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
         "projectName": "PijinTrader",
-        "projectPath": "G:\\stuff\\Escape From Tarkov stuff\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
+        "projectPath": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
         "packagesPath": "C:\\Users\\buhh\\.nuget\\packages\\",
-        "outputPath": "G:\\stuff\\Escape From Tarkov stuff\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\obj\\",
+        "outputPath": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\buhh\\AppData\\Roaming\\NuGet\\NuGet.Config"

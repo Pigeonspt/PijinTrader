@@ -1,0 +1,52 @@
+[
+{
+  "type": "bottom",
+  "suiteId": "697a715c0d1ca75df0303d71",
+  "outfitId": "697a715dae68050015303d72",
+  "bottomId": "697a71608ffbceb904303d73",
+  "locales": {
+    "en": {
+      "name": "Helikon-Tex Hybrid Outback Pants ",
+      "description": "Helikon-Tex Hybrid Outback Pants"
+    }
+  },
+  "bottomBundlePath": "Gear/Clothing/Pants/helikonpants.bundle",
+  "traderId": "RAGMAN",
+  "side": [
+    "Bear",
+    "Usec"
+  ],
+  "loyaltyLevel": 1,
+  "profileLevel": 1,
+  "standing": 0,
+  "currencyId": "MONEY_ROUBLES",
+  "price": 25000,
+  "questRequirements": [],
+  "achievementRequirements": []
+},
+  {
+    "type": "top",
+    "suiteId": "698f17247b946c986929ec78",
+    "outfitId": "698f17235dab8acdd229ec77",
+    "topId": "698f1721c895e5b4ec29ec76",
+    "handsId": "698f17207d331712d229ec75",
+    "locales": {
+      "en": {
+        "name": "Multicam Rash Guard",
+        "description": "Rash Guard"
+      }
+    },
+    "topBundlePath": "Gear/Clothing/Uppers/multicamrashguard.bundle",
+    "handsBundlePath": "Gear/Clothing/Arms/multicamrashguardarms.bundle",
+    "traderId": "RAGMAN",
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "loyaltyLevel": 1,
+    "profileLevel": 5,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 25000
+  }
+]

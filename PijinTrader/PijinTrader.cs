@@ -34,6 +34,8 @@ public class PijinTrader(
     {
         Assembly assembly = Assembly.GetExecutingAssembly();
         await wttCommon.CustomItemServiceExtended.CreateCustomItems(assembly);
+        await wttCommon.CustomClothingService.CreateCustomClothing(assembly);
+        await wttCommon.CustomHeadService.CreateCustomHeads(assembly);
         await Task.CompletedTask;
     }
 }

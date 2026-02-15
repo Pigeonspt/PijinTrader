@@ -1,0 +1,11 @@
+﻿
+{
+  "698df665248b886894abcd81": {
+    "path": "heads/paintedhead.bundle",
+    "addHeadToPlayer": true,
+    "side": ["Bear", "Usec"],
+    "locales": {
+      "en": "Painted Head"
+    }
+  }
+}
