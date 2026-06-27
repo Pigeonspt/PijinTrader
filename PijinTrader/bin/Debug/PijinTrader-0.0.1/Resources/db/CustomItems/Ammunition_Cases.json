@@ -1,0 +1,615 @@
+{
+  "68b6d39cd8c75308ee8b913e": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Storage/AmmunitionCases/item_container_556_case.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Grids": [
+        {
+          "_id": "5aafbde786f774389d0cbc11",
+          "_name": "main",
+          "_parent": "5aafbde786f774389d0cbc0f",
+          "_props": {
+            "cellsH": 7,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "657026451419851aef03e733",
+                  "657024d8c5d7d4cb4d078567",
+                  "6570264acfc010a0f5006a50",
+                  "657024debfc87b3a34093238",
+                  "6570264d1419851aef03e736",
+                  "5447ac644bdc2d6c208b4567",
+                  "65702652cfc010a0f5006a53",
+                  "657024e3c5d7d4cb4d07856a",
+                  "65702656c5d7d4cb4d078591",
+                  "657024e8cfc010a0f5006a0d",
+                  "6570265bcfc010a0f5006a56",
+                  "657024ecc5d7d4cb4d07856d",
+                  "6570265f1419851aef03e739",
+                  "657024f01419851aef03e715",
+                  "65702664cfc010a0f5006a59",
+                  "657024f5cfc010a0f5006a10",
+                  "6570266bc5d7d4cb4d078594",
+                  "657024f9bfc87b3a3409323b",
+                  "65702681bfc87b3a3409325f",
+                  "64898583d5b4df6140000a1d",
+                  "5c11279ad174af029d64592b",
+                  "5c0d5ae286f7741e46554302",
+                  "601949593ae8f707c4608daa",
+                  "60194943740c5d77f6705eea",
+                  "59e6918f86f7746c9f75e849",
+                  "59e690b686f7746c9f75e848",
+                  "59e6906286f7746c9f75e847",
+                  "59e68f6f86f7746c9f75e846",
+                  "54527ac44bdc2d36668b4567",
+                  "54527a984bdc2d4e668b4567",
+                  "59e6927d86f77411da468256",
+                  "59e6920f86f77411d82aa167"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Ammunition Case 5.56x45",
+        "shortName": "5.56x45",
+        "description": "Thank you Eurker"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_stock_000"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false, "traders": {
+      "SKIER": {
+        "6912267d5654f67f25d60012": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68b73f97cc2854cb24e3bc19": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Storage/AmmunitionCases/item_container_9mm_case.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Grids": [
+        {
+          "_id": "5aafbde786f774389d0cbc11",
+          "_name": "main",
+          "_parent": "5aafbde786f774389d0cbc0f",
+          "_props": {
+            "cellsH": 7,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5c0d56a986f774449d5de529",
+                  "5efb0e16aeb21837e749c7ff",
+                  "56d59d3ad2720bdb418b4577",
+                  "58864a4f2459770fcc257101",
+                  "5efb0da7a29a85116f6ea05f",
+                  "5a3c16fe86f77452b62de32a",
+                  "5c3df7d588a4501f290594e5",
+                  "64b7bbb74b75259c590fa897",
+                  "5c925fa22e221601da359b7b",
+                  "65702591c5d7d4cb4d07857c",
+                  "64aceafcb5bf5e95f50a4c20",
+                  "657025961419851aef03e721",
+                  "6570259bc5d7d4cb4d07857f",
+                  "648987d673c462723909a151",
+                  "657025a4bfc87b3a34093250",
+                  "5739d41224597779c3645501",
+                  "657025a81419851aef03e724",
+                  "6570259fcfc010a0f5006a32",
+                  "5c1127bdd174af44217ab8b9"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Ammunition Case 9x19mm",
+        "shortName": "9X19",
+        "description": "Thank you Eurker"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_stock_000"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6912267d5654f67f25d60013": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68b745030d2b54878200da07": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Storage/AmmunitionCases/item_container_308_case.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Grids": [
+        {
+          "_id": "5aafbde786f774389d0cbc11",
+          "_name": "main",
+          "_parent": "5aafbde786f774389d0cbc0f",
+          "_props": {
+            "cellsH": 7,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5e023e53d4353e3302577c4c",
+                  "5a608bf24f39f98ffc77720e",
+                  "58dd3ad986f77403051cba8f",
+                  "6768c25aa7b238f14a08d3f6",
+                  "5efb0c1bd79ff02a1f5e68d9",
+                  "5e023e6e34d52a55c3304f71",
+                  "5e023e88277cce2b522ff2b1",
+                  "65702561cfc010a0f5006a28",
+                  "6570254fcfc010a0f5006a22",
+                  "65702554bfc87b3a34093247",
+                  "65702558cfc010a0f5006a25",
+                  "6769b8e3c1a1466c850658a8",
+                  "65702566bfc87b3a3409324d",
+                  "648984e3f09d032aa9399d53",
+                  "6570255dbfc87b3a3409324a"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Ammunition Case 7.62x51mm",
+        "shortName": "7.62x51mm",
+        "description": "Thank you Eurker"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_stock_000"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+    "traders": {
+      "SKIER": {
+        "6912267d5654f67f25d60014": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68b75664ffe492e9c619c348": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Storage/AmmunitionCases/item_container_545_case.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Grids": [
+        {
+          "_id": "5aafbde786f774389d0cbc11",
+          "_name": "main",
+          "_parent": "5aafbde786f774389d0cbc0f",
+          "_props": {
+            "cellsH": 7,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5c0d5e4486f77478390952fe",
+                  "61962b617c6c7b169525f168",
+                  "56dfef82d2720bbd668b4567",
+                  "56dff026d2720bb8668b4567",
+                  "56dff061d2720bb5668b4567",
+                  "56dff0bed2720bb0668b4567",
+                  "56dff216d2720bbd668b4568",
+                  "56dff2ced2720bb4668b4567",
+                  "56dff338d2720bbd668b4569",
+                  "56dff3afd2720bba668b4567",
+                  "56dff421d2720b5f5a8b4567",
+                  "56dff4a2d2720bbd668b456a",
+                  "56dff4ecd2720b5f5a8b4568",
+                  "6570900858b315e8b70a8a98",
+                  "64898602f09d032aa9399d56",
+                  "5737292724597765e5728562",
+                  "57372a7f24597766fe0de0c1",
+                  "57372ac324597767001bc261",
+                  "57372b832459776701014e41",
+                  "57372b832459776701014e41",
+                  "57372bd3245977670b7cd243",
+                  "57372bad245977670b7cd242",
+                  "57372bd3245977670b7cd243",
+                  "57372c21245977670937c6c2",
+                  "57372c89245977685d4159b1",
+                  "5737330a2459776af32363a1",
+                  "5737339e2459776af261abeb",
+                  "57372d1b2459776862260581",
+                  "57372db0245977685d4159b2",
+                  "657025ebc5d7d4cb4d078588",
+                  "5c1262a286f7743f8a69aab2",
+                  "57372deb245977685d4159b3",
+                  "57372e1924597768553071c1",
+                  "57372e4a24597768553071c2",
+                  "57372e73245977685d4159b4",
+                  "57372ebf2459776862260582",
+                  "573733c72459776b0b7b51b0",
+                  "57372ee1245977685d4159b5",
+                  "57372f2824597769a270a191",
+                  "57372f5c24597769917c0131",
+                  "57372f7d245977699b53e301",
+                  "57372fc52459776998772ca1",
+                  "5737300424597769942d5a01"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Ammunition Case 5.45x39mm",
+        "shortName": "5.45x39mm",
+        "description": "Thank you Eurker"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_stock_000"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267d5654f67f25d60016": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "68b75ba88d3f3ffe9e9f5c71": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Storage/AmmunitionCases/item_container_762_case.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Conflictingitems": [],
+      "Grids": [
+        {
+          "_id": "5aafbde786f774389d0cbc11",
+          "_name": "main",
+          "_parent": "5aafbde786f774389d0cbc0f",
+          "_props": {
+            "cellsH": 7,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5c0d5e4486f77478390952fe",
+                  "61962b617c6c7b169525f168",
+                  "56dfef82d2720bbd668b4567",
+                  "56dff026d2720bb8668b4567",
+                  "56dff061d2720bb5668b4567",
+                  "56dff0bed2720bb0668b4567",
+                  "56dff216d2720bbd668b4568",
+                  "56dff2ced2720bb4668b4567",
+                  "56dff338d2720bbd668b4569",
+                  "56dff3afd2720bba668b4567",
+                  "56dff421d2720b5f5a8b4567",
+                  "56dff4a2d2720bbd668b456a",
+                  "56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Ammunition Case 7.62x39mm",  
+        "shortName": "7.62x39mm",
+        "description": "Thank you Eurker"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_stock_000"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267d5654f67f25d60017": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

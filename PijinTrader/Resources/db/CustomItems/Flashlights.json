@@ -1,0 +1,501 @@
+﻿{
+  "6a3905b8026caa0fca99b3e4": {
+    "itemTplToClone": "57d17e212459775a1179a0f5",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_side_scout_mount.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [
+        "6357c98711fb55120211f7e1"
+      ],
+      "Ergonomics": 5,
+      "CoolFactor": 1.03,
+      "HeatFactor": 0.969,
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "687d487caf0a170fbea2e6b4",
+          "_parent": "687d1376e117012beefbd6a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a368a95dca00d0ec4cad1dc",
+                  "6a36c4b5ca3c5107b72c31a6",
+                  "6a37f1fcb92a6a7078358ce7",
+                  "6a37f20b0df51b4e2a104250"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+
+    "locales": {
+      "en": {
+        "name": "Arisaka Side Scout Mount Picatinny",
+        "shortName": "SSM P",
+        "description": ""
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical_2",
+      "mod_tactical_003"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 18657,
+    "handbookPriceRoubles": 12200,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "SKIER": {
+        "691f80dbdeb592ca922fd698": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 18657,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6a3907fff006c700678d33f6": {
+    "itemTplToClone": "57d17e212459775a1179a0f5",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_offset_scout_mount.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [
+        "6357c98711fb55120211f7e1"
+      ],
+      "Ergonomics": 5,
+      "CoolFactor": 1.03,
+      "HeatFactor": 0.969,
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "687d487caf0a170fbea2e6b4",
+          "_parent": "687d1376e117012beefbd6a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a368a95dca00d0ec4cad1dc",
+                  "6a36c4b5ca3c5107b72c31a6",
+                  "6a37f1fcb92a6a7078358ce7",
+                  "6a37f20b0df51b4e2a104250"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+
+    "locales": {
+      "en": {
+        "name": "Arisaka Offset Scout Mount Picatinny",
+        "shortName": "OSM P",
+        "description": ""
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical_2",
+      "mod_tactical_003"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 18657,
+    "handbookPriceRoubles": 12200,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "SKIER": {
+        "6a39918c0a4d628b3ef6b8d9": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 18657,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6a39a08650bb617c6c135ec3": {
+    "itemTplToClone": "57d17e212459775a1179a0f5",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_inline_scout_mount.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [
+        "6357c98711fb55120211f7e1"
+      ],
+      "Ergonomics": 5,
+      "CoolFactor": 1.03,
+      "HeatFactor": 0.969,
+      "Slots": [
+        {
+          "_name": "mod_tactical",
+          "_id": "687d487caf0a170fbea2e6b4",
+          "_parent": "687d1376e117012beefbd6a7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a368a95dca00d0ec4cad1dc",
+                  "6a36c4b5ca3c5107b72c31a6",
+                  "6a37f1fcb92a6a7078358ce7",
+                  "6a37f20b0df51b4e2a104250"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+
+    "locales": {
+      "en": {
+        "name": "Arisaka Inline Scout Mount Picatinny",
+        "shortName": "ISM P",
+        "description": ""
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical_2",
+      "mod_tactical_003"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 18657,
+    "handbookPriceRoubles": 12200,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "SKIER": {
+        "6a39a08fcbf5ab945d913112": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 18657,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6a368a95dca00d0ec4cad1dc": {
+    "itemTplToClone": "689c887cd18a3665b8045743",
+    "parentId": "55818b084bdc2d5b648b4571",
+    "handbookParentId": "5b5f73ab86f774094242f195",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout_fde.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "SureFire M300 vampire Scout Light (fde)",
+        "shortName": "M300V",
+        "description": ""
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false
+  },
+  "6a36c4b5ca3c5107b72c31a6": {
+    "itemTplToClone": "689c887cd18a3665b8045743",
+    "parentId": "55818b084bdc2d5b648b4571",
+    "handbookParentId": "5b5f73ab86f774094242f195",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "SureFire M300 vampire Scout Light",
+        "shortName": "M300V",
+        "description": ""
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false
+  },
+  "6a37f1fcb92a6a7078358ce7": {
+    "itemTplToClone": "689c887cd18a3665b8045743",
+    "parentId": "55818b084bdc2d5b648b4571",
+    "handbookParentId": "5b5f73ab86f774094242f195",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout_fde.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "SureFire 6300 vampire Scout Light (fde)",
+        "shortName": "M600V",
+        "description": ""
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false
+  },
+  "6a37f20b0df51b4e2a104250": {
+    "itemTplToClone": "689c887cd18a3665b8045743",
+    "parentId": "55818b084bdc2d5b648b4571",
+    "handbookParentId": "5b5f73ab86f774094242f195",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "SureFire M600 vampire Scout Light",
+        "shortName": "M600V",
+        "description": ""
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_tactical"
+    ],
+    "fleaPriceRoubles": 3100,
+    "handbookPriceRoubles": 3000,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false
+  }
+}

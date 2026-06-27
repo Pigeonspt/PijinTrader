@@ -1,0 +1,27 @@
+[
+  {
+    "type": "bottom",
+    "suiteId": "697a715c0d1ca75df0303d71",
+    "outfitId": "697a715dae68050015303d72",
+    "bottomId": "697a71608ffbceb904303d73",
+    "locales": {
+      "en": {
+        "name": "Helikon-Tex Hybrid Outback Pants ",
+        "description": "Helikon-Tex Hybrid Outback Pants"
+      }
+    },
+    "bottomBundlePath": "Gear/Clothing/Pants/helikonpants.bundle",
+    "traderId": "RAGMAN",
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 25000,
+    "questRequirements": [],
+    "achievementRequirements": []
+  }
+]
