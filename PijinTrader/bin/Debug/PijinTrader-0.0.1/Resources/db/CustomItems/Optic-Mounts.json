@@ -1,5 +1,5 @@
 {
-  "68bda4e6251ecf44e66363f2": {
+  "6a32f29554c8ece6a0421e79": {
     "itemTplToClone": "615d8d878004cc50514c3233",
     "parentId": "55818b224bdc2dde698b456f",
     "handbookParentId": "5b5f755f86f77447ec5d770e",
@@ -85,11 +85,7 @@
                 "Filter": [
                   "68bda602cc37aa5443be6412",
                   "68bdb1384ac0056332450aef",
-                  "68bdb0964b126c70a5dee9ab",
-                  "68bdaf678c31e83fd1c426ea",
-                  "68bf1b964f01f68dca668e99",
-                  "68bf1bb44ecc4540d7d5da02",
-                  "68bf1ba70d30f872c4a2a265"
+                  "68bf1b964f01f68dca668e99"
                 ]
               }
             ]
@@ -176,32 +172,7 @@
       "Weight": 0.37,
       "Ergonomics": -1,
       "Recoil": -1,
-      "Conflictingitems": [],
-      "Slots": [
-        {
-          "_name": "mod_tactical",
-          "_id": "5344c5b335fac8f5b2dcef2f",
-          "_parent": "e1543def58291668bac8e2c8",
-          "_props": {
-            "filters": [
-              {
-                "Shift": 0,
-                "Filter": [
-                  "57fd23e32459772d0805bcf1",
-                  "544909bb4bdc2d6f028b4577",
-                  "5c06595c0db834001a66af6c",
-                  "61605d88ffa6e502ac5e7eeb",
-                  "5c5952732e2216398b5abda2",
-                  "644a3df63b0b6f03e101e065"
-                ]
-              }
-            ]
-          },
-          "_required": false,
-          "_mergeSlotWithChildren": false,
-          "_proto": "55d30c4c4bdc2db4468b457e"
-        }
-      ]
+      "Conflictingitems": []
     },
     "locales": {
       "en": {
@@ -479,7 +450,7 @@
     "overrideProperties": {
       "ExaminedByDefault": true,
       "Prefab": {
-        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_cap_fde.bundle",
+        "path": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_cap.bundle",
         "rcid": ""
       },
       "Weight": 0.37,
@@ -548,7 +519,7 @@
       }
     }
   },
-  "68bf1b6b10622927a9eb62cf": {
+  "6a32f29a676922def19231af": {
     "itemTplToClone": "615d8d878004cc50514c3233",
     "parentId": "55818b224bdc2dde698b456f",
     "handbookParentId": "5b5f755f86f77447ec5d770e",
@@ -634,11 +605,7 @@
                 "Filter": [
                   "68bda602cc37aa5443be6412",
                   "68bdb1384ac0056332450aef",
-                  "68bdb0964b126c70a5dee9ab",
-                  "68bdaf678c31e83fd1c426ea",
-                  "68bf1b964f01f68dca668e99",
-                  "68bf1bb44ecc4540d7d5da02",
-                  "68bf1ba70d30f872c4a2a265"
+                  "68bf1b964f01f68dca668e99"
                 ]
               }
             ]
@@ -725,32 +692,8 @@
       "Weight": 0.37,
       "Ergonomics": -1,
       "Recoil": -1,
-      "Conflictingitems": [],
-      "Slots": [
-        {
-          "_name": "mod_tactical",
-          "_id": "5344c5b335fac8f5b2dcef2f",
-          "_parent": "e1543def58291668bac8e2c8",
-          "_props": {
-            "filters": [
-              {
-                "Shift": 0,
-                "Filter": [
-                  "57fd23e32459772d0805bcf1",
-                  "544909bb4bdc2d6f028b4577",
-                  "5c06595c0db834001a66af6c",
-                  "61605d88ffa6e502ac5e7eeb",
-                  "5c5952732e2216398b5abda2",
-                  "644a3df63b0b6f03e101e065"
-                ]
-              }
-            ]
-          },
-          "_required": false,
-          "_mergeSlotWithChildren": false,
-          "_proto": "55d30c4c4bdc2db4468b457e"
-        }
-      ]
+      "Conflictingitems": []
+      
     },
     "locales": {
       "en": {
@@ -1195,6 +1138,124 @@
     "traders": {
       "SKIER": {
         "6966a262faffa0c11294c293": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3950,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6a386830f6864bbec1ee4af1": {
+    "itemTplToClone": "615d8d878004cc50514c3233",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Attachments/AR/OpticMounts/Spuhr/mount_all_sphur_micro.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.37,
+      "Ergonomics": -1,
+      "Recoil": -1,
+      "Conflictingitems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "61657230d92c473c770213d7",
+                  "58d399e486f77442e0016fe7"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_scope_000",
+          "_id": "5344c5b335fac8f5b2dcef2f",
+          "_parent": "e1543def58291668bac8e2c8",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "61657230d92c473c770213d7",
+                  "58d399e486f77442e0016fe7"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Sphur BAM 2 (ballistic adjustable mount)",
+        "shortName": "BAM 2",
+        "description": ""
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope"
+    ],
+    "fleaPriceRoubles": 14300,
+    "handbookPriceRoubles": 2900,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2000
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2000
+      }
+    ],
+    "masteries": false,
+
+    "traders": {
+      "SKIER": {
+        "6912267e5654f67f25d60045": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,

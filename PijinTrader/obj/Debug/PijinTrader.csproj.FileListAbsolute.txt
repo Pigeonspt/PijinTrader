@@ -96,3 +96,78 @@ G:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\Pijin
 G:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\refint\PijinTrader.dll
 G:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.pdb
 G:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\ref\PijinTrader.dll
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\bundles.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Optic-Mounts.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Pistol-Grips.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomClothing\CustomClothing.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomHeads\Heads.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Ammunition_Cases.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Armored-rigs.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Charging-Handles.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\CustomBelts.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Loot.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Magazines.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Supressors.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomLocales\en.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.staticwebassets.endpoints.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.deps.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.dll
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.pdb
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.csproj.AssemblyReference.cache
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\rpswa.dswa.cache.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.GeneratedMSBuildEditorConfig.editorconfig
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.AssemblyInfoInputs.cache
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.AssemblyInfo.cs
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.csproj.CoreCompileInputs.cache
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.sourcelink.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\rjimswa.dswa.cache.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\rjsmrazor.dswa.cache.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\rjsmcshtml.dswa.cache.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\scopedcss\bundle\PijinTrader.styles.css
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.json.cache
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.development.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.endpoints.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.dll
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\refint\PijinTrader.dll
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.pdb
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\obj\Debug\ref\PijinTrader.dll
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Gansa_designs_MIRS.json
+D:\001 Working Directory\Modding\SPT INSTALLS\aids 4.0\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Glock_parts.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\bundles.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomClothing\CustomClothing.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomHeads\Heads.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Ammunition_Cases.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Charging-Handles.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\CustomBelts.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Glock_parts.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Loot.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Magazines.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Optic-Mounts.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Pistol-Grips.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Supressors.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomLocales\en.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.staticwebassets.endpoints.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.deps.json
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.dll
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\PijinTrader.pdb
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.csproj.AssemblyReference.cache
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\rpswa.dswa.cache.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.GeneratedMSBuildEditorConfig.editorconfig
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.AssemblyInfoInputs.cache
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.AssemblyInfo.cs
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.csproj.CoreCompileInputs.cache
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.sourcelink.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\rjimswa.dswa.cache.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\rjsmrazor.dswa.cache.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\rjsmcshtml.dswa.cache.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\scopedcss\bundle\PijinTrader.styles.css
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.json.cache
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.development.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\staticwebassets.build.endpoints.json
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.dll
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\refint\PijinTrader.dll
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\PijinTrader.pdb
+C:\spt\MODDING\PijinTrader\PijinTrader\obj\Debug\ref\PijinTrader.dll
+C:\spt\MODDING\PijinTrader\PijinTrader\bin\Debug\PijinTrader-0.0.1\Resources\db\CustomItems\Flashlights.json

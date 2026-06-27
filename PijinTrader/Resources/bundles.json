@@ -5,36 +5,13 @@
     "assets/commonassets/physics/physicsmaterials.bundle"
   ],
   "manifest": [
-    {
-      "key": "Weapons/Lowpoly/M4/lowpoly_m4.bundle",
-      "dependencyKeys": [
-        "shaders",
-        "cubemaps",
-        "assets/commonassets/physics/physicsmaterials.bundle",
-        "assets/content/weapons/weapon_root_anim_fix.bundle",
-        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
-        "assets/systems/effects/heathaze/defaultheathaze.bundle",
-        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
-        "assets/content/audio/weapons/generic",
-        "assets/content/audio/blendoptions/assets.bundle",
-        "assets/content/weapons/additional_hands/client_assets.bundle"
-      ]
-    },
+    
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_irregular_defence_special_k_fde.bundle"},
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_irregular_defence_special_k_blk.bundle"},
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_geissele_a17_blk.bundle"},
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_geissele_a17_fde.bundle"},
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_diefreeco_kungfu_fde.bundle"},
     {"key": "Attachments/AR/PistolGrips/pistolgrip_ar15_diefreeco_kungfu_blk.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_fde.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_fde.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_fde.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_fde.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_cap_fde.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_blk.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_blk.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_blk.bundle"},
-    {"key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_blk.bundle"},
     {"key": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech.bundle"},
     {"key": "Attachments/AR/OpticMounts/GBRS/mount_all_gbrs_lerna_eotech_fde.bundle"},
     {"key": "Attachments/AR/ChargingHandles/charge_ar15_aero_breach_blk.bundle"},
@@ -44,19 +21,171 @@
     {"key": "Storage/AmmunitionCases/item_container_545_case.bundle"},
     {"key": "Storage/AmmunitionCases/item_container_556_case.bundle"},
     {"key": "Storage/AmmunitionCases/item_container_762_case.bundle"},
-    {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_fde.bundle"},
-    {"key": "Attachments/AR/Suppressors/Shields/silencer_modtac_shield_blk.bundle"},
-    {"key": "Attachments/AR/Suppressors/silcencer_helious_liberty_fde.bundle"},
-    {"key": "Gear/Helmets/item_equipment_helmet_finnish_stahlhelm.bundle"},
     {"key": "Attachments/AR/Magazines/mag_stanag_magpul_pmag_gen_m3_556x45_20_xorp.bundle"},
     {"key": "Gear/Clothing/Pants/helikonpants.bundle"},
     {"key": "Gear/Belts/item_equipment_belt_pijin.bundle"},
-    {"key": "Loot/agnes_tachyon.bundle"},
     {"key": "Loot/boykisser.bundle"},
     {"key": "heads/paintedhead.bundle"},
-    {"key": "Gear/Helmets/hrtscrim.bundle"},
-    {"key": "Gear/Clothing/Uppers/multicamrashguard.bundle"},
-    {"key": "Gear/Clothing/Arms/multicamrashguardarms.bundle"},
-    {"key": "Gear/Armor/plateframesmersh.bundle"}
+    {"key": "Attachments/Glock/Slides/reciever_glock_glock_17_jagwerks.bundle"},
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+
+
+
+
+
+
+
+
+
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_base_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_longboard_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_midboard_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shortboard_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+
+    {
+      "key": "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_cap.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/OpticMounts/OMM/mount_all_irregular_defence_omm_shared.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/OpticMounts/Spuhr/mount_all_sphur_micro.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout_shared.bundle,"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/Lights/Surefire/flashlight_surefire_m300_ultra_scout_shared.bundle,"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout_shared.bundle,"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Attachments/AR/Lights/Surefire/flashlight_surefire_m600_ultra_scout_shared.bundle,"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_side_scout_mount.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_offset_scout_mount.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/AR/Lights/LightMounts/mount_picatinny_arisaka_inline_scout_mount.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    }
+
   ]
 }

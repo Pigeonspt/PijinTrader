@@ -319,19 +319,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\buhh\\.nuget\\packages\\": {}
+    "C:\\Users\\ohtag\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "0.0.1",
     "restore": {
-      "projectUniqueName": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
+      "projectUniqueName": "C:\\spt\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
       "projectName": "PijinTrader",
-      "projectPath": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
-      "packagesPath": "C:\\Users\\buhh\\.nuget\\packages\\",
-      "outputPath": "G:\\001 Working Directory\\Modding\\SPT INSTALLS\\aids 4.0\\MODDING\\PijinTrader\\PijinTrader\\obj\\",
+      "projectPath": "C:\\spt\\MODDING\\PijinTrader\\PijinTrader\\PijinTrader.csproj",
+      "packagesPath": "C:\\Users\\ohtag\\.nuget\\packages\\",
+      "outputPath": "C:\\spt\\MODDING\\PijinTrader\\PijinTrader\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\buhh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\ohtag\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -397,7 +397,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\buhh\\.dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\ohtag\\.dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
